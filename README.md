@@ -23,6 +23,6 @@
 ├── eslint.config.js          
 ├── index.html               
 ├── package-lock.json         
-├── package.json              # Lista de dependências e scripts do projeto
-└── vite.config.js            # Configuração do Vite (build e plugins)
+├── package.json              
+└── vite.config.js            
  ```
