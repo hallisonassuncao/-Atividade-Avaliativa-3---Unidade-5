@@ -5,5 +5,5 @@
 - ESLint (padronização e boas práticas de código)
 
 # ⚙️ Recursos
-• 	Setup inicial para React com Vite: pronto para começar o desenvolvimento.
-• 	Hot Module Replacement (HMR): atualizações instantâneas sem recarregar a página.
+- Setup inicial para React com Vite: pronto para começar o desenvolvimento.
+- Hot Module Replacement (HMR): atualizações instantâneas sem recarregar a página.
