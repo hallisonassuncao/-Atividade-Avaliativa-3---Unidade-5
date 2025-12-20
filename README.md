@@ -1,3 +1,7 @@
+# 🎯 Objetivo da Atividade
+
+- Desenvolver uma aplicação web para gestão e organização de dados, aplicando os conceitos de CRUD (Criar, Ler, Atualizar e Excluir), componentização e persistência de dados no navegador.
+
 # ✨Principais tecnologias:
 
 - React (biblioteca para interfaces dinâmicas)
