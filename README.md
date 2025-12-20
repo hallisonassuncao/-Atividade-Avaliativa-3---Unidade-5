@@ -1,4 +1,4 @@
-# 🧠Principais tecnologias:
+# ✨Principais tecnologias:
 
 - React (biblioteca para interfaces dinâmicas)
 - Vite (ferramenta de build rápida e moderna)
